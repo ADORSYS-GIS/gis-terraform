@@ -1,0 +1,5 @@
+venv
+*tfplan*
+.idea
+.terraform
+*.tfstate*
