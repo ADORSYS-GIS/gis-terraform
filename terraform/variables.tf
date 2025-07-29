@@ -24,15 +24,9 @@ variable "student_public_keys" {
   description = "map of student_name → SSH public key"
 }
 
-variable "instance_type" {
-  type        = string
-  default     = "t3.medium"
-  description = "must be c5.xlarge, t2.medium or t3.medium"
-
-  validation {
-    condition = contains(["t2.medium", "t3.medium", "c5.xlarge"], var.instance_type)
-    error_message = "instance_type must be c5.xlarge, t2.medium or t3.medium"
-  }
+variable "machine_types" {
+  type = map(number)
+  description = "map of machine type → machine count"
 }
 
 variable "spot_max_price" {

@@ -28,8 +28,9 @@ variable "public_keys" {
   description = "map of student_name → SSH public key"
 }
 
-variable "instance_type" {
-  type = string
+variable "machine_types" {
+  type = map(number)
+  description = "map of machine type → machine count"
 }
 
 variable "spot_max_price" {

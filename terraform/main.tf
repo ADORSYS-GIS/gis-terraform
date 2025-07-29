@@ -18,7 +18,7 @@ module "ec2" {
   security_group_id = module.vpc.security_group_id
   subnet_id         = module.vpc.subnet_id
   public_keys       = var.student_public_keys
-  instance_type     = var.instance_type
+  machine_types     = var.machine_types
   spot_max_price    = var.spot_max_price
 
   tags = merge(local.tags, {
