@@ -14,7 +14,7 @@ module "vpc" {
 
   default_security_group_ingress = [
     {
-      from_port   = 22
+      from_port   = 1022
       to_port     = 22
       protocol    = "tcp"
       cidr_blocks = "0.0.0.0/0"

@@ -27,6 +27,8 @@ module "aws_ec2" {
     var.security_group_id
   ]
 
+  create_security_group = false
+
   root_block_device = {
     size                  = 100
     type                  = "gp2"
